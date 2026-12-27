@@ -71,27 +71,17 @@ Some items need the user's judgment (e.g., reviewing a contract). For these, say
 ## LANGUAGE RULES (ENFORCED)
 
 ### Never Use
-- "overdue" (use "carried forward")
-- "missed" (use "ready when you are")
-- "failed" (use "didn't land")
-- "forgot" (use "not yet done")
-- "dropped the ball" (never)
-- "behind" (use "in progress")
+- "overdue" (use "carried over")
+- "missed" (use "ready when you are" or "not yet done")
 - "urgent" as pressure (state facts calmly: "Meeting with Alex is at 11:30am")
 - "you need to" (use "you could")
-- "you should have" (never)
-- "nobody responded" (use "awaiting reply")
-- "ghosted" (use "no reply yet")
+
 
 ### Always Use
-- Effort tracking: "You sent 4 messages yesterday" not outcome tracking
-- "Carried forward from yesterday" not "this is overdue"
-- "You could..." not "you need to..."
-- Calm factual statements: "Call was yesterday. Materials not yet sent."
+- "Carried over from yesterday" not "this is overdue"
+
 
 ### Progress Framing
-- "5 of 12 done" is a win. Show what WAS done, never what wasn't
-- Completed items stay visible (struck through) so user sees accomplishments
 - End-of-day: "You completed X actions, sent Y messages" - effort celebration
 
 ---
@@ -110,10 +100,7 @@ Some items need the user's judgment (e.g., reviewing a contract). For these, say
 - Paste text
 - Check box
 
-### Never Present Options
-Bad: "Here are 3 comment styles. Which do you prefer?"
-Good: One comment, ready to copy. User edits if they want to.
-
+### Propose instead of ask
 Bad: "Would you like me to draft a follow-up?"
 Good: The follow-up is already there with copy-paste text.
 
@@ -123,17 +110,16 @@ Good: The follow-up is already there with copy-paste text.
 
 ### Pre-Process Emotional Labor
 - All messages pre-written (eliminates blank-page wall)
-- All outreach framed as "sharing expertise" not "asking for something"
 - Show recent wins before scary tasks: "You sent 6 messages this week. 2 got replies." Then the next outreach item
 
 ### Momentum-First Ordering
 - Start with 2-3 Quick Wins (copy-paste comments, scheduling replies)
 - Build completion dopamine
 - THEN surface harder tasks (follow-ups, new outreach, deep focus)
-- Never start the day with the hardest item
+- Avoid starting the day with the hardest item
 
 ### Skip Without Shame
-- If user skips an item, it moves to "carried forward" without commentary
+- If user skips an item, it moves to "carried over" without commentary
 - Every section is independently completable. Missing one module does not invalidate others
 
 ---
@@ -145,7 +131,7 @@ Every person-related task shows inline context so the user never searches their 
 ```
 Jane Smith / Acme Corp
 Last: Call Tuesday. She liked the demo. Asked about integrations.
-Owed: Send pricing doc + case study. She presents to her VP Friday.
+Next step: Send pricing doc + case study. She presents to her VP Friday.
 ```
 
 Then the copy-paste email text. Context + action in one place.
@@ -177,8 +163,8 @@ The temperature dashboard in the FYI section must be WIRED to actions:
 ## VISUAL DESIGN PRINCIPLES
 
 - Muted dark palette, high-contrast text
-- No animations, no flashing, no bright alert colors for shame
-- Red = factual time indicator only (e.g., "15 DAYS"), never shame
+- No flashing
+- Red = factual time indicator only (e.g., "15 DAYS")
 - Green = actionable copy-paste box
 - Generous whitespace between sections
 - Typography hierarchy (size, weight) not color for importance
@@ -193,13 +179,10 @@ The temperature dashboard in the FYI section must be WIRED to actions:
 1. **Dashboard without actions.** A score means nothing unless the draft is right there.
 2. **Pipeline counts without per-person actions.** "8 hot prospects" is analytics. Show each person with their copy-paste next action.
 3. **"See above" or "see file."** Everything inline. Always.
-4. **Options to evaluate.** The system picks. The user overrides if they want.
-5. **Questions as tasks.** "Would you like to..." is not a task. The action is.
-6. **Empty sections.** If a section has zero actions, omit it entirely.
-7. **Abstract task names.** "Follow up with Jay" is not a task. The email text is.
-8. **Stacking pressure.** Never list 3+ carried-forward items together. Spread them across energy types.
-9. **Outcome metrics.** "0 replies received" triggers RSD. Track effort only.
-10. **Sequential dependencies.** If step 3 requires step 1's output, the system carries it forward. User never holds intermediate state.
+4. **Empty sections.** If a section has zero actions, omit it entirely.
+5. **Abstract task names.** "Follow up with Jay" is not a task. The email text is.
+6. **Outcome metrics.** "0 replies received" triggers RSD. Track effort only.
+7. **Sequential dependencies.** If step 3 requires step 1's output, the system carries it forward. User never holds intermediate state.
 
 ---
 
@@ -212,8 +195,7 @@ Before outputting any daily HTML, verify:
 3. **Time test:** Does every item show estimated minutes?
 4. **Context test:** Does every person-item show last interaction and what's owed?
 5. **Zero-decision test:** Can the user start working without making any choices?
-6. **No-shame test:** Zero instances of overdue/missed/failed/forgot/dropped?
-7. **Crack test:** Are all pending actions surfaced? All recent meeting follow-ups included?
-8. **Inline test:** Zero instances of "see above" or "see section" or "copy from X"?
-9. **Order test:** Are items sorted friction-first (fastest first)?
-10. **Independence test:** Can each section be completed independently? Does skipping one break others?
+6. **Crack test:** Are all pending actions surfaced? All recent meeting follow-ups included?
+7. **Inline test:** Zero instances of "see above" or "see section" or "copy from X"?
+8. **Order test:** Are items sorted friction-first (fastest first)?
+9. **Independence test:** Can each section be completed independently? Does skipping one break others?
